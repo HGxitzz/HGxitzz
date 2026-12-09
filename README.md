@@ -1,3 +1,5 @@
+![Banner](https://capsule-render.vercel.app/api?type=waving&color=0:FFE066,100:E6A800&height=200&section=header&text=Hyago%20Henrique&fontColor=1a1a1a&fontSize=50&fontAlignY=35&desc=Desenvolvedor%20Java%20%7C%20Ci%C3%AAncia%20da%20Computa%C3%A7%C3%A3o&descAlignY=58&descSize=18)
+
 # Olá, eu sou o Hyago (HG) 👋
 
 Estudante de **Ciência da Computação na Unileste**, com foco em **Java** e **Programação Orientada a Objetos**. Gosto de transformar problemas do dia a dia em sistemas simples, organizados e fáceis de usar.
@@ -13,7 +15,7 @@ Estudante de **Ciência da Computação na Unileste**, com foco em **Java** e **
 
 ### 🛠️ Tecnologias
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white) ![NetBeans](https://img.shields.io/badge/NetBeans-1B6AC6?style=for-the-badge&logo=apachenetbeanside&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) ![Java Swing](https://img.shields.io/badge/Java%20Swing-5382A1?style=for-the-badge&logo=openjdk&logoColor=white) ![Orientação a Objetos](https://img.shields.io/badge/Orienta%C3%A7%C3%A3o%20a%20Objetos-6E40C9?style=for-the-badge) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white) ![Markdown](https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white)
+![Java](https://img.shields.io/badge/Java-FFC800?style=for-the-badge&logo=openjdk&logoColor=black) ![NetBeans](https://img.shields.io/badge/NetBeans-FFC800?style=for-the-badge&logo=apachenetbeanside&logoColor=black) ![Git](https://img.shields.io/badge/Git-FFC800?style=for-the-badge&logo=git&logoColor=black) ![GitHub](https://img.shields.io/badge/GitHub-FFC800?style=for-the-badge&logo=github&logoColor=black) ![Java Swing](https://img.shields.io/badge/Java%20Swing-FFC800?style=for-the-badge&logo=openjdk&logoColor=black) ![Orientação a Objetos](https://img.shields.io/badge/Orienta%C3%A7%C3%A3o%20a%20Objetos-FFC800?style=for-the-badge) ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-FFC800?style=for-the-badge&logo=githubactions&logoColor=black) ![Markdown](https://img.shields.io/badge/Markdown-FFC800?style=for-the-badge&logo=markdown&logoColor=black)
 
 ### 📈 Minhas contribuições
 
@@ -21,4 +23,6 @@ Estudante de **Ciência da Computação na Unileste**, com foco em **Java** e **
 
 ### 📫 Contato
 
-[![Email](https://img.shields.io/badge/Email-yagoh838%40gmail.com-E6A800?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yagoh838@gmail.com)
+[![Email](https://img.shields.io/badge/yagoh838%40gmail.com-FFC800?style=for-the-badge&logo=gmail&logoColor=black)](mailto:yagoh838@gmail.com)
+
+![Rodapé](https://capsule-render.vercel.app/api?type=waving&color=0:E6A800,100:FFE066&height=120&section=footer)
