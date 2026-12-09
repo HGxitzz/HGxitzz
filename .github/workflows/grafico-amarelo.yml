@@ -1,0 +1,71 @@
+name: Grafico amarelo
+
+on:
+  schedule:
+    - cron: "0 3 * * *"   # todo dia 00:00 no horario de Brasilia
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: write
+
+jobs:
+  gerar:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Gerar grafico de contribuicoes (inclui as privadas)
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          USUARIO: ${{ github.repository_owner }}
+        run: |
+          mkdir -p dist
+          python3 - <<'PY'
+          import json, os, urllib.request
+          q = """query($u:String!){user(login:$u){contributionsCollection{contributionCalendar{
+                 totalContributions weeks{contributionDays{date contributionCount weekday}}}}}}"""
+          req = urllib.request.Request(
+              "https://api.github.com/graphql",
+              data=json.dumps({"query": q, "variables": {"u": os.environ["USUARIO"]}}).encode(),
+              headers={"Authorization": "bearer " + os.environ["GITHUB_TOKEN"],
+                       "Content-Type": "application/json"})
+          cal = json.load(urllib.request.urlopen(req))["data"]["user"]["contributionsCollection"]["contributionCalendar"]
+          dias = [d for w in cal["weeks"] for d in w["contributionDays"]]
+          maior = max([d["contributionCount"] for d in dias] + [1])
+          cores = ["#e6a800", "#fff3a3", "#ffe066", "#ffc800", "#e6a800"]
+          def nivel(c):
+              if c == 0: return 0
+              r = c / maior
+              return 1 if r <= .25 else 2 if r <= .5 else 3 if r <= .75 else 4
+          meses = ["Jan","Fev","Mar","Abr","Mai","Jun","Jul","Ago","Set","Out","Nov","Dez"]
+          s, topo, esq = 14, 34, 30
+          partes, ultimo_mes = [], None
+          for x, w in enumerate(cal["weeks"]):
+              for d in w["contributionDays"]:
+                  n = nivel(d["contributionCount"])
+                  op = ' fill-opacity="0.15"' if n == 0 else ''
+                  partes.append(f'<rect x="{esq+x*s}" y="{topo+d["weekday"]*s}" width="11" height="11" rx="2" fill="{cores[n]}"{op}>'
+                                f'<title>{d["date"]}: {d["contributionCount"]}</title></rect>')
+              m = int(w["contributionDays"][0]["date"][5:7])
+              if m != ultimo_mes:
+                  partes.append(f'<text x="{esq+x*s}" y="{topo-6}">{meses[m-1]}</text>')
+                  ultimo_mes = m
+          for i, nome in ((1, "Seg"), (3, "Qua"), (5, "Sex")):
+              partes.append(f'<text x="0" y="{topo+i*s+10}">{nome}</text>')
+          largura = esq + len(cal["weeks"]) * s + 10
+          svg = (f'<svg xmlns="http://www.w3.org/2000/svg" width="{largura}" height="{topo+7*s+10}" '
+                 f'font-family="sans-serif" font-size="10" fill="#8b949e">'
+                 f'<text x="0" y="12" font-size="13" fill="#e6a800">{cal["totalContributions"]} contribuicoes no ultimo ano</text>'
+                 + "".join(partes) + '</svg>')
+          open("dist/grafico.svg", "w").write(svg)
+          print("total:", cal["totalContributions"])
+          PY
+
+      - name: Publicar na branch output
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
