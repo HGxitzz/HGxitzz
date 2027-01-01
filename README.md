@@ -4,7 +4,7 @@
 
 Estudante de **Ciência da Computação na Unileste**, com foco em **Java** e **Programação Orientada a Objetos**. Gosto de transformar problemas do dia a dia em sistemas simples, organizados e fáceis de usar.
 
-[![Em busca de estágio em desenvolvimento em Ipatinga/MG](https://capsule-render.vercel.app/api?type=transparent&height=60&text=Em%20busca%20de%20est%C3%A1gio%20em%20desenvolvimento%20em%20Ipatinga%2FMG&fontColor=FF8C00&fontSize=28&fontAlignY=50)](https://www.linkedin.com/in/hyago-henrique-363660455/)
+[![Em busca de estágio em desenvolvimento](https://capsule-render.vercel.app/api?type=transparent&height=60&text=Em%20busca%20de%20est%C3%A1gio%20em%20desenvolvimento&fontColor=FF8C00&fontSize=28&fontAlignY=50)](https://www.linkedin.com/in/hyago-henrique-363660455/)
 
 ### 🚀 Projetos em destaque
 
