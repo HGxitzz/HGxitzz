@@ -23,6 +23,6 @@ Estudante de **Ciência da Computação na Unileste**, com foco em **Java** e **
 
 ### 📫 Contato
 
-[![Email](https://img.shields.io/badge/yagoh838%40gmail.com-FFC800?style=for-the-badge&logo=gmail&logoColor=black)](mailto:yagoh838@gmail.com)
+[![Email](https://img.shields.io/badge/yagoh838%40gmail.com-FFC800?style=for-the-badge&logo=gmail&logoColor=black)](mailto:yagoh838@gmail.com) [![Telegram](https://img.shields.io/badge/Telegram-FFC800?style=for-the-badge&logo=telegram&logoColor=black)](https://t.me/+5531984433161)
 
 ![Rodapé](https://capsule-render.vercel.app/api?type=waving&color=0:E6A800,100:FFE066&height=120&section=footer)
