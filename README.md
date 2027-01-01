@@ -23,6 +23,6 @@ Estudante de **Ciência da Computação na Unileste**, com foco em **Java** e **
 
 ### 📫 Contato
 
-[![Email](https://img.shields.io/badge/yagoh838%40gmail.com-FFC800?style=for-the-badge&logo=gmail&logoColor=black)](mailto:yagoh838@gmail.com) [![Telegram](https://img.shields.io/badge/Telegram-FFC800?style=for-the-badge&logo=telegram&logoColor=black)](https://t.me/+5531984433161)
+[![Email](https://img.shields.io/badge/yagoh838%40gmail.com-FFC800?style=for-the-badge&logo=gmail&logoColor=black)](mailto:yagoh838@gmail.com) [![Telegram](https://img.shields.io/badge/Telegram-FFC800?style=for-the-badge&logo=telegram&logoColor=black)](https://t.me/+5531984433161) [![LinkedIn](https://img.shields.io/badge/LinkedIn-FFC800?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbC1ydWxlPSJldmVub2RkIiBkPSJNMiAwaDIwYTIgMiAwIDAgMSAyIDJ2MjBhMiAyIDAgMCAxLTIgMkgyYTIgMiAwIDAgMS0yLTJWMmEyIDIgMCAwIDEgMi0yek0zLjUgOXYxMS41aDMuNlY5ek01LjMgMy4zYTIgMiAwIDEgMCAwIDQuMSAyIDIgMCAwIDAgMC00LjF6TTkuNCA5djExLjVoMy41di01LjdjMC0zLjkgNC0zLjkgNCAwdjUuN2gzLjZ2LTYuM2MwLTYtNS44LTYuNi03LjctMy42Vjl6Ii8%2BPC9zdmc%2B)](https://www.linkedin.com/in/hyago-henrique-363660455/)
 
 ![Rodapé](https://capsule-render.vercel.app/api?type=waving&color=0:E6A800,100:FFE066&height=120&section=footer)
